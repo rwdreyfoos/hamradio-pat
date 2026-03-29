@@ -1,0 +1,6 @@
+downloads/
+*.qcow2
+*.vdi
+*.vmdk
+*.zip
+.DS_Store
